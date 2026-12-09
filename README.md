@@ -1,10 +1,10 @@
 # Projet Logiciel Libre : Modification de 7-Zip (LZMA SDK)
 
-**Réalisé par** : Betrouche Mehdi  
-**Enseignant** : M. Bouzidi
-**Niveau d'étude** : L1 Informatique
-**Section**: B
-**Groupe** : B6
+-**Réalisé par** : Betrouche Mehdi  
+-**Enseignant** : M. Bouzidi
+-**Niveau d'étude** : L1 Informatique
+-**Section**: B
+-**Groupe** : B6
 ## Présentation du projet
 Dans le cadre du module *Fondements du logiciel libre*, ce dépôt applique les **4 libertés fondamentales du logiciel libre** (utiliser, étudier, modifier et redistribuer).
 
