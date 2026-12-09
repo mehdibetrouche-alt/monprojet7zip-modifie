@@ -2,7 +2,7 @@
 
 - **Réalisé par:**  Betrouche Mehdi  
 - **Enseignant:**  M. Bouzidi
-- **Niveau d'étude:** L1 Informatique
+- **Niveau d'étude:** L1 Informatique + sciences économiques
 - **Section:** B
 - **Groupe:** B6
 ## Présentation du projet
